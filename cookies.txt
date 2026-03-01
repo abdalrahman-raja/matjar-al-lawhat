@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+2020.ae	TRUE	/	FALSE	1999999999	i18n_redirected	ar
+2020.ae	TRUE	/	FALSE	1999999999	SameSite	Lax
+2020.ae	TRUE	/	FALSE	1999999999	auth.strategy	local
+
